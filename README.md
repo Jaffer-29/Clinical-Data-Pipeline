@@ -6,7 +6,7 @@
 
 Dumroo Hackathon 2026 | Problem 3, Healthcare | **Author: Muhammad Jaffer**
 
-[Result](#result) | [How it works](#how-it-works) | [Set up](#set-up) | [Run](#run) | [API](#use-the-api) | [Privacy](#privacy) | [Limits](#known-limits) | [Author](#author)
+[Result](#result) | [How it works](#how-it-works) | [Set up](#set-up) | [Run](#run) | [API](#use-the-api) | [Diagrams](#uml-diagrams) | [Privacy](#privacy) | [Limits](#known-limits) | [Author](#author)
 
 ## Result
 
@@ -115,6 +115,27 @@ folder, outside this repo. To use your own, set `CLINICAL_KEY` to 32 characters 
 | `pipeline/audit.py` | Record what happened to each row |
 | `reference/` | Approved units, text results, drugs and brands |
 | `crosscheck.py`, `demo.py` | The independent check, and the demo |
+
+## UML diagrams
+
+**Running the pipeline:** what happens, in order, after one command.
+
+![Sequence diagram of the pipeline](docs/UML%20Diagrams/Sequence%20Pipeline.png)
+
+**Asking the API:** when a question is answered (200), refused (403) or rejected (422).
+
+![Sequence diagram of the API](docs/UML%20Diagrams/Sequence%20Api.png)
+
+**The private database:** every ID is made up, every date is shifted, and there is no birth date.
+
+![Database diagram](docs/UML%20Diagrams/Database.png)
+
+| More diagrams | What it shows |
+|---|---|
+| [Use case](docs/UML%20Diagrams/Use%20Case%20Diagram.png) | Who uses the system, and what is blocked |
+| [Components](docs/UML%20Diagrams/Components.png) | How the files depend on each other |
+| [Classes](docs/UML%20Diagrams/Classes.png) | The classes and main functions |
+| [Activity](docs/UML%20Diagrams/Activity%20Diagram.png) | The journey of one lab result |
 
 ## Bad inputs
 
