@@ -4,9 +4,9 @@
 
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB) ![DuckDB](https://img.shields.io/badge/DuckDB-database-FFC107) ![FastAPI](https://img.shields.io/badge/FastAPI-counts%20only-009688) ![pytest](https://img.shields.io/badge/pytest-260%20tests-0B4DFF)
 
-Dumroo Hackathon 2026 | Problem 3, Healthcare | Muhammad Jaffer
+Dumroo Hackathon 2026 | Problem 3, Healthcare | **Author: Muhammad Jaffer**
 
-[Result](#result) | [How it works](#how-it-works) | [Set up](#set-up) | [Run](#run) | [API](#use-the-api) | [Privacy](#privacy) | [Limits](#known-limits)
+[Result](#result) | [How it works](#how-it-works) | [Set up](#set-up) | [Run](#run) | [API](#use-the-api) | [Privacy](#privacy) | [Limits](#known-limits) | [Author](#author)
 
 ## Result
 
@@ -145,4 +145,14 @@ The API answers questions about large groups and refuses attempts to single some
 - [Design note](DESIGN.md): decisions, limits and what was left out
 - [AI log](AI_LOG.md): how AI was used, and what it got wrong
 
-Data: Coherent Data Set, MITRE, CC BY 4.0. All patients are synthetic, and no data is stored in this repo.
+## Data
+
+Coherent Data Set, MITRE, CC BY 4.0. All patients are synthetic, and no data is stored in this repo.
+
+## Author
+
+**Muhammad Jaffer**
+
+- Email: m.jaffer2904@gmail.com
+
+Built with AI assistance. See the [AI log](AI_LOG.md).
