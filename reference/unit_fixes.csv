@@ -1,0 +1,8 @@
+code,written_unit,from_value,below_value,multiply_by,why
+1742-6,[iU]/L,,,1,Same unit written differently
+1920-8,[iU]/L,,,1,Same unit written differently
+6768-6,[iU]/L,,,1,Same unit written differently
+33914-3,mL/min,,,1,LOINC 33914-3 is defined per 1.73 m2 so only the label is short
+10834-0,g/L,,10,1,A globulin of 2 to 4 is only possible in g/dL so the label is wrong
+10834-0,g/L,10,,0.1,A real g/L value converted to g/dL
+2885-2,g/dL,20,,0.1,A protein of 60 to 80 is only possible in g/L so the label is wrong

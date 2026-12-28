@@ -1,0 +1,12 @@
+# Never commit data, outputs or secrets
+data/
+out/
+*.duckdb
+*.duckdb.wal
+.env
+*.key
+*.zip
+/*.csv
+__pycache__/
+.pytest_cache/
+.venv/
